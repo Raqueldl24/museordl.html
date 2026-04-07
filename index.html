@@ -1,0 +1,100 @@
+# museordl
+>>>>>perspective
+<html>
+  <head>
+    <script src="https://aframe.io/releases/1.7.1/aframe.min.js"></script>
+     <script src="https://supereggbert.github.io/aframe-htmlembed-component/dist/build.js"></script>
+
+        </head>
+  <body>
+    <a-scene>
+      <a-assets>
+        <img id="suelo" src="suelos.jpg">
+        <img id="pared" src="paredes.jpg">
+        <img id="viga" src="vigas.jpg">
+        <img id="leo" src="leonardo.jpg">
+        <img id="mad" src="madeera.jpg">
+        
+        <img id="panel" src="panel.jpg">
+        <img id="engra" src="eng.jpg">
+        <img id="corr" src="correa.jpg">
+        <img id="rue" src="ruedasf.jpg">
+        <img id="cad" src="cadena.jpg">
+        <img id="tor" src="tornillotuerca_3d_lozanoysoria.jpg">
+        <img id="bie" src="biela.jpg">
+        <img id="lev" src="leva.jpg">
+        <img id="crema" src="cremallera.jpg">
+        
+      <a-asset-item id="mesa" src="mesa_circular.glb"></a-asset-item>
+      <a-asset-item id="planta" src="a_bizarre_alien_plant.glb"></a-asset-item>
+      <a-asset-item id="engranaje" src="engranaje.glb"></a-asset-item>
+      <a-asset-item id="engranaje2" src="engranaje2.glb"></a-asset-item>
+      <a-asset-item id="pol-co" src="Polea-correa.glb"></a-asset-item>
+      <a-asset-item id="cam" src="security_camera.glb"></a-asset-item>
+      </a-assets> 
+
+       <a-entity gltf-model="#mesa"  scale="0.5 0.5 0.5"  position="1.93 0.06 -3.48"></a-entity>
+       <a-entity gltf-model="#planta"  scale="0.3 0.4 0.3"  position="1.92 1 -3.5"></a-entity>
+       <a-entity gltf-model="#engranaje"  scale="20 20 20 " rotation="-90 90 0"  src="#mad" position="-1.75 1.25 -3.7"></a-entity>
+       <a-entity gltf-model="#pol-co"  scale="20 20 20 " rotation="90 0 0"  src="#mad" position="2 1.6 -3.7"></a-entity>                
+       <a-entity gltf-model="#cam"  scale="1 1 1 " rotation="0 90 0" position="-2 2.15 -1.1"></a-entity>
+      
+      <a-entity> 
+      <a-box position="0 1.25 -4" rotation="0 0 0" width="5" height="2.5" depth="0.1" src="#pared"></a-box>
+      <a-box position="0 1.25 -3.9" rotation="0 0 0" width="3" height="1.5" depth="0.1" src="#leo"></a-box>
+      <a-box position="0 0 -2.5" rotation="-90 0 0" width="5" height="3" depth="0.1" src="#suelo"></a-box>
+      <a-box position="-2.5 1.25 -3.75" rotation="0 90 0" width="0.5" height="2.5" depth="0.1" src="#pared"></a-box>
+      <a-box position="-2.5 2.25 -2.5" rotation="0 90 0" width="2" height="0.5" depth="0.1" src="#pared"></a-box>
+      <a-box position="-2.5 0.25 -2.5" rotation="0 90 0" width="2" height="0.5" depth="0.1" src="#pared"></a-box>
+      <a-box position="-2.5 1.25 -1.25" rotation="0 90 0" width="0.5" height="2.5" depth="0.1" src="#pared"></a-box>
+      <!-- EXPOSITOR1 --> 
+    <a-box position="-1.25 0.75 -2.5" width="1" height="1.5" depth="1" animation="property: rotation; to: 0 360 0; dur: 20000; loop: true" src="#panel">
+      <!-- Caja frontal -->
+      <a-box position="0 0.3 0.52"   width="0.75" height="0.5" depth="0.01" src="#engra"></a-box>
+      <a-text value="ENGRANAJES" position="0 0.7 0.5" align="center" color="black" opacity="1" scale="0.5 0.5 0.5"></a-text>
+
+     <!-- Caja trasera -->
+      <a-box position="0 0.3 -0.52" width="0.75" height="0.5" depth="0.01" src="#corr"></a-box>
+      <a-text value="POLEAS-CORREA" position="0 0.7 -0.51" align="center" color="black" rotation="0 180 0" opacity="1" scale="0.5 0.5 1"></a-text>
+    
+      <!-- Caja izquierda -->
+      <a-box position="-0.52 0.3 0"  rotation="0 90 0" width="0.75" height="0.5" depth="0.01" src="#rue"></a-box>
+      <a-text value="RUEDAS DE FRICCION" position="-0.51 0.7 0" align="center" rotation="0 -90 0" color="black" opacity="1" scale="0.4 0.5 1"></a-text>
+    <!-- Caja derecha -->
+       <a-box position="0.52 0.3 0"  rotation="0 -90 0" width="0.75" height="0.5" depth="0.01" src="#cad"></a-box>
+       <a-text value="P-CADENA" position="0.51 0.7 0" align="center" rotation="0 90 0" color="black" opacity="1" scale="0.5 0.5 1"></a-text>
+      </a-box>  
+    <!-- EXPOSITOR2 --> 
+    <a-box position="1 0.75 -1.75" width="1" height="1.5" depth="1" animation="property: rotation; to: 0 360 0; dur: 20000; loop: true"  src="#panel">
+       <!-- Caja frontal -->
+      <a-box position="0 0.3 0.52" width="0.75" height="0.5" depth="0.01" src="#tor"></a-box>
+      <a-text value="TORNILLO-TUERCA" position="0 0.7 0.51"  align="center" color="black" 
+            opacity="1" scale="0.5 0.5 1"></a-text>
+    <!-- Caja trasera -->
+      <a-box position="0 0.3 -0.52" width="0.75" height="0.5" depth="0.01" src="#bie"></a-box>
+      <a-text value="BIELA-MANIVELA" position="0 0.7 -0.51"  align="center" color="black"
+            opacity="1" rotation="0 180 0" scale="0.5 0.5 1"></a-text>
+    <!-- Caja izquierda -->
+      <a-box position="-0.50 0.3 0" rotation="0 90 0" width="0.75" height="0.5" depth="0.01" src="#lev"></a-box>
+      <a-text value="LEVA" position="-0.50 0.7 0" rotation="0 -90 0" align="center" color="black"
+            opacity="1" scale="0.5 0.5 1"></a-text>
+    <!-- Caja derecha -->
+      <a-box position="0.52 0.3 0"  rotation="0 -90 0" width="0.75" height="0.5" depth="0.01" src="#crema"></a-box>
+      <a-text value="P-CREMALLERA" position="0.51 0.7 0 " rotation="0 90 0" align="center" color="black"
+            opacity="1" scale="0.5 0.5 1"></a-text>
+    </a-box>
+     
+    <a-box position="2.5 1.25 -3.75" rotation="0 90 0" width="0.5" height="2.5" depth="0.1" src="#pared"></a-box>
+      <a-box position="2.5 2.25 -2.5" rotation="0 90 0" width="2" height="0.5" depth="0.1" src="#pared"></a-box>
+      <a-box position="2.5 0.25 -2.5" rotation="0 90 0" width="2" height="0.5" depth="0.1" src="#pared"></a-box>
+      <a-box position="2.5 1.25 -1.25" rotation="0 90 0" width="0.5" height="2.5" depth="0.1" src="#pared"></a-box>
+      <a-box position="0 2.5 -2.5" rotation="-90 0 0" width="5" height="3" depth="0.1" src="#viga"></a-box>
+    </a-entity> 
+      <a-sky src="campo.jpg" rotation="0 -90 0"></a-sky>
+      <a-entity id="leftHand" hand-tracking-controls="hand: left;"></a-entity>
+      <a-entity id="rightHand" hand-tracking-controls="hand: right;"></a-entity>
+            
+    </a-scene>
+  </body>
+  </html>
+      =======
